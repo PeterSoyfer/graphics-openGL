@@ -1,6 +1,17 @@
 # graphics-openGL
 One interesting computer graphics project written in C++ using OpenGL library.
 
+Version 4.2 (macOS)
+irrKlang replaced by miniaudio (music: tuman.mp3); runs on macOS with Apple's GLUT;
+particles show their own picture (pic2.jpeg), the same on both sides.
+1. Keep sphere-v4.2.cpp, stb_image.h, miniaudio.h, miniaudio.c,
+   grob-tex-1024-inv-sph.jpg, pic2.jpeg and tuman.mp3 in one folder.
+2. Execute in Terminal: "clang -O2 -c miniaudio.c"
+3. Then: "clang++ -std=c++11 -O2 -DGL_SILENCE_DEPRECATION sphere-v4.2.cpp miniaudio.o
+   -framework OpenGL -framework GLUT -o sphere"
+4. Run ./sphere from that folder (Esc quits), and enjoy!
+Tested on macOS 27.2 (Apple M3 Pro).
+
 Compilation instructions
 1. Download and extract the file 'Soyfer-OpenGL-Task-3.0.3.7z'
 2. libIrrKlang.so must be placed in the compiler directory (e.g. /user/lib/x86_64-linux-gnu).
